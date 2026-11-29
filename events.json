@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T08:34:59-08:00",
+  "generatedAt": "2026-11-28T16:06:25-08:00",
   "sourceSheet": "https://docs.google.com/spreadsheets/d/1MUaqFYckyHhrbwvh9DszqYijJiX6WyWwrZPNVhPBt24/edit",
   "events": [
     {
@@ -4256,10 +4256,10 @@
       "url": "https://noevalleytownsquare.com/events/",
       "source": "noevalleytownsquare.com",
       "submittedBy": "",
-      "lastChecked": "2026-11-06 14:27 PT",
-      "checkedAt": "2026-11-06T14:27:00-08:00",
-      "cancelled": false,
-      "cancelReason": "",
+      "lastChecked": "2026-11-28 16:08 PT",
+      "checkedAt": "2026-11-28T16:08:00-08:00",
+      "cancelled": true,
+      "cancelReason": "Canceled due to weather (per Noe Valley Town Square)",
       "postponed": false,
       "status": "Confirmed"
     },
