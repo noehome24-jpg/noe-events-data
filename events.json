@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T23:17:35-08:00",
+  "generatedAt": "2026-12-05T07:13:37-08:00",
   "sourceSheet": "https://docs.google.com/spreadsheets/d/1MUaqFYckyHhrbwvh9DszqYijJiX6WyWwrZPNVhPBt24/edit",
   "events": [
     {
@@ -5213,6 +5213,36 @@
       "submittedBy": "",
       "lastChecked": "2026-12-02 11:15 PT",
       "checkedAt": "2026-12-02T11:15:00-08:00",
+      "cancelled": false,
+      "cancelReason": "",
+      "postponed": false,
+      "status": "Confirmed"
+    },
+    {
+      "id": "e5a1c7d02",
+      "date": "2026-12-05",
+      "day": "Saturday",
+      "month": "Dec",
+      "dayNum": 5,
+      "start": "16:00",
+      "startRaw": "16:00",
+      "time": "4:00pm",
+      "title": "Musae in Concert: Guided by Starlight",
+      "location": "Noe Valley Ministry",
+      "address": "1021 Sanchez St, San Francisco",
+      "desc": "Women's choir concert by Musae, a nonprofit. Tickets through the organizer (Givebutter). Children welcome; a child who needs a seat needs a ticket. The show is recorded, with the video free in late December. End time not published.",
+      "endRaw": "",
+      "price": "General $25; VIP reserved seating $50, per organizer (last checked Dec 3; fees at checkout not shown).",
+      "free": false,
+      "tags": [
+        "arts",
+        "family"
+      ],
+      "url": "https://www.musae.org/guided-by-starlight",
+      "source": "musae.org",
+      "submittedBy": "",
+      "lastChecked": "2026-12-05 07:12 PT",
+      "checkedAt": "2026-12-05T07:12:00-08:00",
       "cancelled": false,
       "cancelReason": "",
       "postponed": false,
