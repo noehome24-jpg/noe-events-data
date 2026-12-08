@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T07:13:37-08:00",
+  "generatedAt": "2026-12-08T12:54:07-08:00",
   "sourceSheet": "https://docs.google.com/spreadsheets/d/1MUaqFYckyHhrbwvh9DszqYijJiX6WyWwrZPNVhPBt24/edit",
   "events": [
     {
@@ -5249,6 +5249,36 @@
       "status": "Confirmed"
     },
     {
+      "id": "e8b528dfb",
+      "date": "2026-12-10",
+      "day": "Thursday",
+      "month": "Dec",
+      "dayNum": 10,
+      "start": "18:30",
+      "startRaw": "18:30",
+      "time": "6:30pm - 8:30pm",
+      "title": "Christmas Carol Run with Midnight Runners SF",
+      "location": "Running Wylder",
+      "address": "1354 Castro St, San Francisco",
+      "desc": "A 5k at community pace through Noe Valley with occasional stops to carol, then back at the store to hang out, snack and sip. Holiday attire encouraged. Route not yet posted. Hosted by Midnight Runners SF with Running Wylder.",
+      "endRaw": "20:30",
+      "price": "Price not posted or confirmed.",
+      "free": false,
+      "tags": [
+        "active",
+        "community"
+      ],
+      "url": "https://www.heylo.com/event/-P7YLV88Q-jTvu_gfKlJ",
+      "source": "heylo.com",
+      "submittedBy": "",
+      "lastChecked": "2026-12-08 12:54 PT",
+      "checkedAt": "2026-12-08T12:54:00-08:00",
+      "cancelled": false,
+      "cancelReason": "",
+      "postponed": false,
+      "status": "Confirmed; Sahil approved publication"
+    },
+    {
       "id": "e6e4b96eb",
       "date": "2026-12-12",
       "day": "Saturday",
@@ -5427,6 +5457,36 @@
       "cancelReason": "Library closed for Martin Luther King Jr. Day",
       "postponed": false,
       "status": "Confirmed"
+    },
+    {
+      "id": "e45ac9bcb",
+      "date": "2027-01-21",
+      "day": "Thursday",
+      "month": "Jan",
+      "dayNum": 21,
+      "start": "18:30",
+      "startRaw": "18:30",
+      "time": "6:30pm",
+      "title": "Dona Murad Author Event: Librae, Third-culture Recipes from a Cult New York Bakery",
+      "location": "Omnivore Books on Food",
+      "address": "3885A Cesar Chavez St",
+      "desc": "Free in-store author talk. First come, first served seating, with overflow outside. Book purchase optional.",
+      "endRaw": "",
+      "price": "Free",
+      "free": true,
+      "tags": [
+        "food",
+        "arts"
+      ],
+      "url": "https://omnivorebooks.myshopify.com/products/dona-murad-author-event-librae-third-culture-recipes-from-a-cult-new-york-bakery",
+      "source": "omnivorebooks.myshopify.com",
+      "submittedBy": "",
+      "lastChecked": "2026-12-08 12:54 PT",
+      "checkedAt": "2026-12-08T12:54:00-08:00",
+      "cancelled": false,
+      "cancelReason": "",
+      "postponed": false,
+      "status": "Confirmed; Sahil approved publication"
     }
   ],
   "recurring": [
@@ -5490,30 +5550,6 @@
         "family"
       ],
       "free": true
-    },
-    {
-      "id": "rc0427684",
-      "title": "Book Club: Alone Together Book Club",
-      "day": "Monday",
-      "cadence": "monthly",
-      "when": "Third Monday monthly",
-      "time": "4:00pm – 5:00pm",
-      "startRaw": "16:00",
-      "endRaw": "17:00",
-      "desc": "Teen/middle-school book club",
-      "details": "For ages 10-18. Silent reading, then journaling or discussion. Check dated branch listings for cancellations.",
-      "location": "Noe Valley Library, 451 Jersey St",
-      "url": "https://sfpl.org/events/2026/11/16/book-club-alone-together-book-club",
-      "tags": [
-        "family",
-        "arts",
-        "social"
-      ],
-      "free": true,
-      "instanceDates": [
-        "2026-11-16",
-        "2027-01-18"
-      ]
     },
     {
       "id": "r82529401",
@@ -5956,30 +5992,6 @@
       "url": "https://www.novysf.com/",
       "sourceNote": "",
       "source": "novysf.com",
-      "lastChecked": "2026-08-23 13:30 PT",
-      "checkedAt": "2026-08-23T13:30:00-07:00"
-    },
-    {
-      "id": "hh11844ecd",
-      "venue": "The Dubliner",
-      "deal": "Daily drink specials",
-      "when": "Daily",
-      "dayList": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday",
-        "Saturday",
-        "Sunday"
-      ],
-      "time": "All day",
-      "timePosted": true,
-      "details": "Beer & shot combo deals; more specials on the boards in the bar",
-      "address": "3838 24th St",
-      "url": "https://www.dublinerbarsf.com/events",
-      "sourceNote": "",
-      "source": "dublinerbarsf.com",
       "lastChecked": "2026-08-23 13:30 PT",
       "checkedAt": "2026-08-23T13:30:00-07:00"
     },
