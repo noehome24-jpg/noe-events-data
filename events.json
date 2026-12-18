@@ -5457,6 +5457,35 @@
    "cancelReason": "",
    "postponed": false,
    "status": "Confirmed; Sahil approved publication"
+  },
+  {
+   "id": "e44428d30",
+   "date": "2026-12-19",
+   "day": "Saturday",
+   "month": "Dec",
+   "dayNum": 19,
+   "start": "14:00",
+   "startRaw": "14:00",
+   "time": "2:00pm - 5:00pm",
+   "title": "Rocket Dog Rescue Fundraiser and Dog Costume Contest",
+   "location": "When Modern Was",
+   "address": "4037 24th St, San Francisco",
+   "desc": "Rocket Dog Rescue fundraiser and dog costume contest hosted by Katya Smirnoff Skyy, with adoptable dogs. The organizer lists 4037 24th St for this event.",
+   "endRaw": "17:00",
+   "price": "$20 entrance fee listed; spectator fee unclear",
+   "free": false,
+   "tags": [
+    "social"
+   ],
+   "url": "https://www.rocketdogrescue.org/events-archive/fundraiseradoption-event-when-modern-was-sf/",
+   "source": "rocketdogrescue.org",
+   "submittedBy": "",
+   "lastChecked": "2026-12-17 16:27 PT",
+   "checkedAt": "2026-12-17T16:27:24-08:00",
+   "cancelled": false,
+   "cancelReason": "",
+   "postponed": false,
+   "status": "Confirmed; Sahil approved publication"
   }
  ],
  "recurring": [
